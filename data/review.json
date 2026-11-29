@@ -1,12 +1,7 @@
 {
- "generatedAt": "2026-11-28T22:02:39.876Z",
+ "generatedAt": "2026-11-29T13:58:51.523Z",
  "_doc": "Pflege-Queue: Sender, die weder in channels.json noch in pay.json/blocklist.json stehen. ftaUnknown = laut liveonsat unverschluesselt - zuerst pruefen.",
  "ftaUnknown": [
-  {
-   "name": "TV Miramar Mozambique",
-   "count": 1,
-   "example": "VfB Stuttgart – Eintracht Frankfurt (bl1)"
-  },
   {
    "name": "Idman TV HD",
    "count": 1,
@@ -35,11 +30,6 @@
    "example": "Holstein Kiel – 1. FC Köln (dfb)"
   },
   {
-   "name": "ZBC Channel 2",
-   "count": 2,
-   "example": "VfB Stuttgart – Eintracht Frankfurt (bl1)"
-  },
-  {
    "name": "5 SPORT Israel HD",
    "count": 2,
    "example": "Besiktas Fuzul Istanbul – Panathinaikos AKTOR Athens (el)"
@@ -48,6 +38,11 @@
    "name": "5 STARS Israel HD",
    "count": 2,
    "example": "Virtus Bologna – Partizan Mozzart Bet Belgrade (el)"
+  },
+  {
+   "name": "ZBC Channel 2",
+   "count": 1,
+   "example": "Borussia Dortmund – Bayer 04 Leverkusen (bl1)"
   },
   {
    "name": "5 PLUS Israel HD",
@@ -65,6 +60,6 @@
   "liveonsat europe-germany-all-football: 403 https://liveonsat.com/europe-germany-all-football.php - nutze Einzelseiten"
  ],
  "notes": [
-  "liveonsat ohne Daten fuer bl3 - Sender von 2 Terminen aus dem Stand vom 2026-11-28T13:57:05.430Z uebernommen"
+  "liveonsat ohne Daten fuer bl3 - Sender von 2 Terminen aus dem Stand vom 2026-11-28T22:02:39.876Z uebernommen"
  ]
 }
