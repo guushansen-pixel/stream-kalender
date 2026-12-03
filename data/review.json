@@ -1,58 +1,12 @@
 {
- "generatedAt": "2026-12-01T23:31:49.964Z",
+ "generatedAt": "2026-12-03T04:40:50.162Z",
  "_doc": "Pflege-Queue: Sender, die weder in channels.json noch in pay.json/blocklist.json stehen. ftaUnknown = laut liveonsat unverschluesselt - zuerst pruefen.",
- "ftaUnknown": [
-  {
-   "name": "Abu Dhabi Sports 1 HD",
-   "count": 2,
-   "example": "VfB Stuttgart – Dynamo Dresden (dfb)"
-  },
-  {
-   "name": "Abu Dhabi Sports 2 HD",
-   "count": 2,
-   "example": "Holstein Kiel – 1. FC Köln (dfb)"
-  },
-  {
-   "name": "La Chaine L´Équipe HD",
-   "count": 1,
-   "example": "FC Bayern München – Hertha BSC (dfb)"
-  }
- ],
+ "ftaUnknown": [],
  "otherUnknown": [
   {
    "name": "Veikkaus TV",
    "count": 10,
    "example": "Olympiacos Piraeus – LDLC ASVEL Villeurbanne (el)"
-  },
-  {
-   "name": "Como TV",
-   "count": 8,
-   "example": "VfB Stuttgart – Dynamo Dresden (dfb)"
-  },
-  {
-   "name": "Sport 2 Hungary HD",
-   "count": 4,
-   "example": "VfB Stuttgart – Dynamo Dresden (dfb)"
-  },
-  {
-   "name": "SuperSport ESPN HD",
-   "count": 4,
-   "example": "VfB Stuttgart – Dynamo Dresden (dfb)"
-  },
-  {
-   "name": "VG+ Sport Norge",
-   "count": 4,
-   "example": "VfB Stuttgart – Dynamo Dresden (dfb)"
-  },
-  {
-   "name": "SuperSport ESPN 2 HD",
-   "count": 3,
-   "example": "Holstein Kiel – 1. FC Köln (dfb)"
-  },
-  {
-   "name": "Astro Football HD",
-   "count": 2,
-   "example": "VfB Stuttgart – Dynamo Dresden (dfb)"
   },
   {
    "name": "5 SPORT Israel HD",
@@ -63,11 +17,6 @@
    "name": "5 STARS Israel HD",
    "count": 2,
    "example": "Virtus Bologna – Partizan Mozzart Bet Belgrade (el)"
-  },
-  {
-   "name": "RTL 4K UHD",
-   "count": 1,
-   "example": "FC Bayern München – Hertha BSC (dfb)"
   },
   {
    "name": "5 PLUS Israel HD",
@@ -84,5 +33,7 @@
  "errors": [
   "liveonsat europe-germany-all-football: 403 https://liveonsat.com/europe-germany-all-football.php - nutze Einzelseiten"
  ],
- "notes": []
+ "notes": [
+  "liveonsat ohne Daten fuer dfb - Sender von 8 Terminen aus dem Stand vom 2026-12-01T23:31:49.964Z uebernommen"
+ ]
 }
