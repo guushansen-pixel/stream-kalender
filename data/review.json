@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T05:46:17.530Z",
+ "generatedAt": "2026-12-04T22:22:23.002Z",
  "_doc": "Pflege-Queue: Sender, die weder in channels.json noch in pay.json/blocklist.json stehen. ftaUnknown = laut liveonsat unverschluesselt - zuerst pruefen.",
  "ftaUnknown": [
   {
@@ -10,21 +10,39 @@
  ],
  "otherUnknown": [
   {
+   "name": "5 SPORT Israel HD",
+   "count": 4,
+   "example": "FC Barcelona – Manchester City (ucl)"
+  },
+  {
+   "name": "5 MAX Israel HD",
+   "count": 4,
+   "example": "Manchester United FC – RB Leipzig (ucl)"
+  },
+  {
+   "name": "5 PLUS Israel HD",
+   "count": 3,
+   "example": "Villarreal CF – Sabah (ucl)"
+  },
+  {
    "name": "Veikkaus TV",
    "count": 3,
    "example": "Olympiacos Piraeus – LDLC ASVEL Villeurbanne (el)"
   },
   {
-   "name": "5 SPORT Israel HD",
+   "name": "5 STARS Israel HD",
+   "count": 2,
+   "example": "FC Bayern München – Slavia Prag (ucl)"
+  },
+  {
+   "name": "5 LIVE Israel HD",
    "count": 1,
-   "example": "Besiktas Fuzul Istanbul – Panathinaikos AKTOR Athens (el)"
+   "example": "Real Betis – Como 1907 (ucl)"
   }
  ],
  "unknownSlugs": [],
  "errors": [
   "liveonsat europe-germany-all-football: 403 https://liveonsat.com/europe-germany-all-football.php - nutze Einzelseiten"
  ],
- "notes": [
-  "liveonsat ohne Daten fuer dfb - Sender von 4 Terminen aus dem Stand vom 2026-12-03T04:40:50.162Z uebernommen"
- ]
+ "notes": []
 }
