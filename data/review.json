@@ -1,19 +1,19 @@
 {
- "generatedAt": "2026-12-04T22:22:23.002Z",
+ "generatedAt": "2026-12-05T14:03:08.328Z",
  "_doc": "Pflege-Queue: Sender, die weder in channels.json noch in pay.json/blocklist.json stehen. ftaUnknown = laut liveonsat unverschluesselt - zuerst pruefen.",
  "ftaUnknown": [
   {
    "name": "Idman TV HD",
-   "count": 3,
-   "example": "FC Bayern München – SC Paderborn 07 (bl1)"
+   "count": 2,
+   "example": "1. FC Union Berlin – Hamburger SV (bl1)"
+  },
+  {
+   "name": "TV Miramar Mozambique",
+   "count": 1,
+   "example": "Eintracht Frankfurt – SV Werder Bremen (bl1)"
   }
  ],
  "otherUnknown": [
-  {
-   "name": "5 SPORT Israel HD",
-   "count": 4,
-   "example": "FC Barcelona – Manchester City (ucl)"
-  },
   {
    "name": "5 MAX Israel HD",
    "count": 4,
@@ -25,9 +25,9 @@
    "example": "Villarreal CF – Sabah (ucl)"
   },
   {
-   "name": "Veikkaus TV",
+   "name": "5 SPORT Israel HD",
    "count": 3,
-   "example": "Olympiacos Piraeus – LDLC ASVEL Villeurbanne (el)"
+   "example": "FC Barcelona – Manchester City (ucl)"
   },
   {
    "name": "5 STARS Israel HD",
