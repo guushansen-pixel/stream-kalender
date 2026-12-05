@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T14:03:08.328Z",
+ "generatedAt": "2026-12-05T22:11:28.967Z",
  "_doc": "Pflege-Queue: Sender, die weder in channels.json noch in pay.json/blocklist.json stehen. ftaUnknown = laut liveonsat unverschluesselt - zuerst pruefen.",
  "ftaUnknown": [
   {
@@ -14,6 +14,16 @@
   }
  ],
  "otherUnknown": [
+  {
+   "name": "Pickx+ Sports 3 HD",
+   "count": 4,
+   "example": "Villarreal CF – Sabah (ucl)"
+  },
+  {
+   "name": "Pickx+ Sports 2 HD",
+   "count": 4,
+   "example": "Viking – Feyenoord Rotterdam (ucl)"
+  },
   {
    "name": "5 MAX Israel HD",
    "count": 4,
@@ -30,9 +40,54 @@
    "example": "FC Barcelona – Manchester City (ucl)"
   },
   {
+   "name": "Sport 24 At Sea HD",
+   "count": 3,
+   "example": "FC Barcelona – Manchester City (ucl)"
+  },
+  {
+   "name": "Sport 24 In Flight HD",
+   "count": 3,
+   "example": "FC Barcelona – Manchester City (ucl)"
+  },
+  {
+   "name": "Sport 24 Extra HD",
+   "count": 3,
+   "example": "Aston Villa – Paris St. Germain (ucl)"
+  },
+  {
+   "name": "Pickx+ Sports 4 HD",
+   "count": 2,
+   "example": "Aston Villa – Paris St. Germain (ucl)"
+  },
+  {
    "name": "5 STARS Israel HD",
    "count": 2,
    "example": "FC Bayern München – Slavia Prag (ucl)"
+  },
+  {
+   "name": "Pickx+ Sports 7 HD",
+   "count": 2,
+   "example": "FC Bayern München – Slavia Prag (ucl)"
+  },
+  {
+   "name": "RTL Club Belgique",
+   "count": 2,
+   "example": "SSC Napoli  – FC Brügge (ucl)"
+  },
+  {
+   "name": "Pickx+ Sports 6 HD",
+   "count": 2,
+   "example": "AS Rom – Sporting CP (ucl)"
+  },
+  {
+   "name": "Pickx+ Sports 5 HD",
+   "count": 2,
+   "example": "Manchester United FC – RB Leipzig (ucl)"
+  },
+  {
+   "name": "Pickx+ Sports 8",
+   "count": 2,
+   "example": "AEK Athen – Galatasaray Istanbul (ucl)"
   },
   {
    "name": "5 LIVE Israel HD",
