@@ -1,16 +1,11 @@
 {
- "generatedAt": "2026-12-05T22:11:28.967Z",
+ "generatedAt": "2026-12-06T14:12:53.015Z",
  "_doc": "Pflege-Queue: Sender, die weder in channels.json noch in pay.json/blocklist.json stehen. ftaUnknown = laut liveonsat unverschluesselt - zuerst pruefen.",
  "ftaUnknown": [
   {
    "name": "Idman TV HD",
-   "count": 2,
-   "example": "1. FC Union Berlin – Hamburger SV (bl1)"
-  },
-  {
-   "name": "TV Miramar Mozambique",
    "count": 1,
-   "example": "Eintracht Frankfurt – SV Werder Bremen (bl1)"
+   "example": "FC Schalke 04 – Borussia Dortmund (bl1)"
   }
  ],
  "otherUnknown": [
