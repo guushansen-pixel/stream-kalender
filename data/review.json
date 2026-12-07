@@ -1,14 +1,13 @@
 {
- "generatedAt": "2026-12-06T22:16:25.517Z",
+ "generatedAt": "2026-12-07T16:43:02.539Z",
  "_doc": "Pflege-Queue: Sender, die weder in channels.json noch in pay.json/blocklist.json stehen. ftaUnknown = laut liveonsat unverschluesselt - zuerst pruefen.",
- "ftaUnknown": [
-  {
-   "name": "Idman TV HD",
-   "count": 1,
-   "example": "FC Schalke 04 – Borussia Dortmund (bl1)"
-  }
- ],
+ "ftaUnknown": [],
  "otherUnknown": [
+  {
+   "name": "Veikkaus TV",
+   "count": 30,
+   "example": "FC Barcelona – Virtus Bologna (el)"
+  },
   {
    "name": "Pickx+ Sports 3 HD",
    "count": 4,
