@@ -1,7 +1,18 @@
 {
- "generatedAt": "2026-12-07T16:43:02.539Z",
+ "generatedAt": "2026-12-08T16:17:51.686Z",
  "_doc": "Pflege-Queue: Sender, die weder in channels.json noch in pay.json/blocklist.json stehen. ftaUnknown = laut liveonsat unverschluesselt - zuerst pruefen.",
- "ftaUnknown": [],
+ "ftaUnknown": [
+  {
+   "name": "CBC Sport HD",
+   "count": 6,
+   "example": "Viking – Feyenoord Rotterdam (ucl)"
+  },
+  {
+   "name": "Ictimai TV HD",
+   "count": 3,
+   "example": "Villarreal CF – Sabah (ucl)"
+  }
+ ],
  "otherUnknown": [
   {
    "name": "Veikkaus TV",
@@ -9,12 +20,77 @@
    "example": "FC Barcelona – Virtus Bologna (el)"
   },
   {
+   "name": "ART Motion Sport 1 HD",
+   "count": 4,
+   "example": "Villarreal CF – Sabah (ucl)"
+  },
+  {
+   "name": "Cytavision Sports 3 HD",
+   "count": 4,
+   "example": "Villarreal CF – Sabah (ucl)"
+  },
+  {
+   "name": "Cytavision Sports 4K 1 UHD",
+   "count": 4,
+   "example": "Villarreal CF – Sabah (ucl)"
+  },
+  {
    "name": "Pickx+ Sports 3 HD",
    "count": 4,
    "example": "Villarreal CF – Sabah (ucl)"
   },
   {
+   "name": "Sony Sports TEN 2 India HD",
+   "count": 4,
+   "example": "Villarreal CF – Sabah (ucl)"
+  },
+  {
+   "name": "Sport 1 Hungary HD",
+   "count": 4,
+   "example": "Villarreal CF – Sabah (ucl)"
+  },
+  {
+   "name": "ART Motion Sport 2 HD",
+   "count": 4,
+   "example": "Viking – Feyenoord Rotterdam (ucl)"
+  },
+  {
+   "name": "Cytavision Sports 4 HD",
+   "count": 4,
+   "example": "Viking – Feyenoord Rotterdam (ucl)"
+  },
+  {
+   "name": "Cytavision Sports 4K 2 UHD",
+   "count": 4,
+   "example": "Viking – Feyenoord Rotterdam (ucl)"
+  },
+  {
+   "name": "Cytavision Sports PPV 3 HD",
+   "count": 4,
+   "example": "Viking – Feyenoord Rotterdam (ucl)"
+  },
+  {
+   "name": "Digi 4K UHD",
+   "count": 4,
+   "example": "Viking – Feyenoord Rotterdam (ucl)"
+  },
+  {
    "name": "Pickx+ Sports 2 HD",
+   "count": 4,
+   "example": "Viking – Feyenoord Rotterdam (ucl)"
+  },
+  {
+   "name": "Sony Sports TEN 1 India HD",
+   "count": 4,
+   "example": "Viking – Feyenoord Rotterdam (ucl)"
+  },
+  {
+   "name": "Sport 2 Hungary HD",
+   "count": 4,
+   "example": "Viking – Feyenoord Rotterdam (ucl)"
+  },
+  {
+   "name": "We Sport Moldova",
    "count": 4,
    "example": "Viking – Feyenoord Rotterdam (ucl)"
   },
@@ -44,12 +120,102 @@
    "example": "FC Barcelona – Manchester City (ucl)"
   },
   {
+   "name": "Q Sport League HD",
+   "count": 3,
+   "example": "Aston Villa – Paris St. Germain (ucl)"
+  },
+  {
    "name": "Sport 24 Extra HD",
    "count": 3,
    "example": "Aston Villa – Paris St. Germain (ucl)"
   },
   {
+   "name": "MTV Urheilu 2 Suomi HD",
+   "count": 2,
+   "example": "Villarreal CF – Sabah (ucl)"
+  },
+  {
+   "name": "New World Sport 2 Mauritius",
+   "count": 2,
+   "example": "Villarreal CF – Sabah (ucl)"
+  },
+  {
+   "name": "Silk Universal HD",
+   "count": 2,
+   "example": "Villarreal CF – Sabah (ucl)"
+  },
+  {
+   "name": "SuperSport Football Plus HD",
+   "count": 2,
+   "example": "Villarreal CF – Sabah (ucl)"
+  },
+  {
+   "name": "SuperSport MáXimo 1 HD",
+   "count": 2,
+   "example": "Villarreal CF – Sabah (ucl)"
+  },
+  {
+   "name": "MTV Urheilu 1 Suomi HD",
+   "count": 2,
+   "example": "Viking – Feyenoord Rotterdam (ucl)"
+  },
+  {
+   "name": "New World Sport 3 Togo",
+   "count": 2,
+   "example": "Viking – Feyenoord Rotterdam (ucl)"
+  },
+  {
+   "name": "SuperSport MáXimo 2A HD",
+   "count": 2,
+   "example": "Viking – Feyenoord Rotterdam (ucl)"
+  },
+  {
+   "name": "SuperSport Premier League HD",
+   "count": 2,
+   "example": "Viking – Feyenoord Rotterdam (ucl)"
+  },
+  {
+   "name": "Kanal A Slovenija HD",
+   "count": 2,
+   "example": "FC Barcelona – Manchester City (ucl)"
+  },
+  {
+   "name": "LaLiga TV Bar HD",
+   "count": 2,
+   "example": "FC Barcelona – Manchester City (ucl)"
+  },
+  {
+   "name": "Sony Sports TEN 3 India HD",
+   "count": 2,
+   "example": "FC Barcelona – Manchester City (ucl)"
+  },
+  {
+   "name": "Sony Sports TEN 4 India HD",
+   "count": 2,
+   "example": "FC Barcelona – Manchester City (ucl)"
+  },
+  {
+   "name": "Zor TV Uzbekistan",
+   "count": 2,
+   "example": "FC Barcelona – Manchester City (ucl)"
+  },
+  {
+   "name": "ART Motion Sport 3 HD",
+   "count": 2,
+   "example": "Aston Villa – Paris St. Germain (ucl)"
+  },
+  {
+   "name": "Cytavision Sports 6 HD",
+   "count": 2,
+   "example": "Aston Villa – Paris St. Germain (ucl)"
+  },
+  {
    "name": "Pickx+ Sports 4 HD",
+   "count": 2,
+   "example": "Aston Villa – Paris St. Germain (ucl)"
+  },
+  {
+   "name": "Sony Sports TEN 5 India HD",
    "count": 2,
    "example": "Aston Villa – Paris St. Germain (ucl)"
   },
@@ -59,9 +225,34 @@
    "example": "FC Bayern München – Slavia Prag (ucl)"
   },
   {
+   "name": "ART Motion Sport 4 HD",
+   "count": 2,
+   "example": "FC Bayern München – Slavia Prag (ucl)"
+  },
+  {
+   "name": "Cytavision Sports 7 HD",
+   "count": 2,
+   "example": "FC Bayern München – Slavia Prag (ucl)"
+  },
+  {
    "name": "Pickx+ Sports 7 HD",
    "count": 2,
    "example": "FC Bayern München – Slavia Prag (ucl)"
+  },
+  {
+   "name": "Q Sport Arena HD",
+   "count": 2,
+   "example": "FC Bayern München – Slavia Prag (ucl)"
+  },
+  {
+   "name": "ART Motion Sport 6 HD",
+   "count": 2,
+   "example": "SSC Napoli  – FC Brügge (ucl)"
+  },
+  {
+   "name": "Cytavision Sports 2 HD",
+   "count": 2,
+   "example": "SSC Napoli  – FC Brügge (ucl)"
   },
   {
    "name": "RTL Club Belgique",
@@ -74,13 +265,208 @@
    "example": "AS Rom – Sporting CP (ucl)"
   },
   {
+   "name": "Q Sport Football HD",
+   "count": 2,
+   "example": "AS Rom – Sporting CP (ucl)"
+  },
+  {
    "name": "Pickx+ Sports 5 HD",
    "count": 2,
    "example": "Manchester United FC – RB Leipzig (ucl)"
   },
   {
+   "name": "ART Motion Sport 5 HD",
+   "count": 2,
+   "example": "AEK Athen – Galatasaray Istanbul (ucl)"
+  },
+  {
    "name": "Pickx+ Sports 8",
    "count": 2,
+   "example": "AEK Athen – Galatasaray Istanbul (ucl)"
+  },
+  {
+   "name": "Blue Sport 10 Live HD",
+   "count": 1,
+   "example": "Villarreal CF – Sabah (ucl)"
+  },
+  {
+   "name": "SuperSport Grandstand HD",
+   "count": 1,
+   "example": "Villarreal CF – Sabah (ucl)"
+  },
+  {
+   "name": "Blue Sport 9 Live HD",
+   "count": 1,
+   "example": "Viking – Feyenoord Rotterdam (ucl)"
+  },
+  {
+   "name": "Silk Sport 1 HD",
+   "count": 1,
+   "example": "Viking – Feyenoord Rotterdam (ucl)"
+  },
+  {
+   "name": "Blue Sport 1 Live UHD",
+   "count": 1,
+   "example": "FC Barcelona – Manchester City (ucl)"
+  },
+  {
+   "name": "Blue Sport 2 Live HDR",
+   "count": 1,
+   "example": "FC Barcelona – Manchester City (ucl)"
+  },
+  {
+   "name": "Blue Sport D 1 HD",
+   "count": 1,
+   "example": "FC Barcelona – Manchester City (ucl)"
+  },
+  {
+   "name": "New World Sport 1 Mauritius",
+   "count": 1,
+   "example": "FC Barcelona – Manchester City (ucl)"
+  },
+  {
+   "name": "Blue Sport 3 Live HDR",
+   "count": 1,
+   "example": "Aston Villa – Paris St. Germain (ucl)"
+  },
+  {
+   "name": "Blue Sport 7 Live HD",
+   "count": 1,
+   "example": "Aston Villa – Paris St. Germain (ucl)"
+  },
+  {
+   "name": "Blue Sport D 2 HD",
+   "count": 1,
+   "example": "Aston Villa – Paris St. Germain (ucl)"
+  },
+  {
+   "name": "MTV MAX Suomi HD",
+   "count": 1,
+   "example": "Aston Villa – Paris St. Germain (ucl)"
+  },
+  {
+   "name": "Silk Sport 2 HD",
+   "count": 1,
+   "example": "Aston Villa – Paris St. Germain (ucl)"
+  },
+  {
+   "name": "SuperSport Action HD",
+   "count": 1,
+   "example": "Aston Villa – Paris St. Germain (ucl)"
+  },
+  {
+   "name": "SuperSport MáXimo 3A HD",
+   "count": 1,
+   "example": "Aston Villa – Paris St. Germain (ucl)"
+  },
+  {
+   "name": "SuperSport PSL HD",
+   "count": 1,
+   "example": "Aston Villa – Paris St. Germain (ucl)"
+  },
+  {
+   "name": "TVNet Sport Azerbaijan",
+   "count": 1,
+   "example": "Aston Villa – Paris St. Germain (ucl)"
+  },
+  {
+   "name": "Blue Sport 3 Live HD",
+   "count": 1,
+   "example": "FC Bayern München – Slavia Prag (ucl)"
+  },
+  {
+   "name": "Blue Sport 4 Live HDR",
+   "count": 1,
+   "example": "FC Bayern München – Slavia Prag (ucl)"
+  },
+  {
+   "name": "New World Sport 5 Togo",
+   "count": 1,
+   "example": "FC Bayern München – Slavia Prag (ucl)"
+  },
+  {
+   "name": "SuperSport Football HD",
+   "count": 1,
+   "example": "FC Bayern München – Slavia Prag (ucl)"
+  },
+  {
+   "name": "Blue Sport 5 Live HD",
+   "count": 1,
+   "example": "SSC Napoli  – FC Brügge (ucl)"
+  },
+  {
+   "name": "New World Sport 6 Togo",
+   "count": 1,
+   "example": "SSC Napoli  – FC Brügge (ucl)"
+  },
+  {
+   "name": "SuperSport LaLiga HD",
+   "count": 1,
+   "example": "SSC Napoli  – FC Brügge (ucl)"
+  },
+  {
+   "name": "ART Motion PRIME",
+   "count": 1,
+   "example": "AS Rom – Sporting CP (ucl)"
+  },
+  {
+   "name": "Blue Sport 4 Live HD",
+   "count": 1,
+   "example": "AS Rom – Sporting CP (ucl)"
+  },
+  {
+   "name": "Cytavision Sports 1 HD",
+   "count": 1,
+   "example": "AS Rom – Sporting CP (ucl)"
+  },
+  {
+   "name": "MTV Urheilu 3 Suomi HD",
+   "count": 1,
+   "example": "AS Rom – Sporting CP (ucl)"
+  },
+  {
+   "name": "New World Sport 4 Togo",
+   "count": 1,
+   "example": "AS Rom – Sporting CP (ucl)"
+  },
+  {
+   "name": "SuperSport Kickoff HD",
+   "count": 1,
+   "example": "AS Rom – Sporting CP (ucl)"
+  },
+  {
+   "name": "SuperSport MáXimo 360",
+   "count": 1,
+   "example": "AS Rom – Sporting CP (ucl)"
+  },
+  {
+   "name": "Blue Sport 2 Live HD",
+   "count": 1,
+   "example": "Manchester United FC – RB Leipzig (ucl)"
+  },
+  {
+   "name": "Cytavision Sports 5 HD",
+   "count": 1,
+   "example": "Manchester United FC – RB Leipzig (ucl)"
+  },
+  {
+   "name": "Silk Sport 3 HD",
+   "count": 1,
+   "example": "Manchester United FC – RB Leipzig (ucl)"
+  },
+  {
+   "name": "Blue Sport 6 Live HD",
+   "count": 1,
+   "example": "AEK Athen – Galatasaray Istanbul (ucl)"
+  },
+  {
+   "name": "New World Sport 7 Togo",
+   "count": 1,
+   "example": "AEK Athen – Galatasaray Istanbul (ucl)"
+  },
+  {
+   "name": "SuperSport Extra HD",
+   "count": 1,
    "example": "AEK Athen – Galatasaray Istanbul (ucl)"
   },
   {
