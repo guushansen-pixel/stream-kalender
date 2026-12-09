@@ -1,6 +1,7 @@
 {
-  "_doc": "Regeln ohne Spielgenauigkeit. Treffer erscheinen als 'moeglich' (Programm pruefen), nie als 'sicher'. channel = id aus channels.json; countries ueberschreibt country/regions des Kanals. weekdays = 0 (So) bis 6 (Sa) in Berliner Zeit; germanOnly = nur Spiele mit deutschem Team.",
+  "_doc": "Regeln ohne Spielgenauigkeit. Treffer erscheinen als 'moeglich' (Programm pruefen), nie als 'sicher'. channel = id aus channels.json; countries ueberschreibt country/regions des Kanals. weekdays = 0 (So) bis 6 (Sa) in Berliner Zeit; germanOnly = nur Spiele mit deutschem Team. pay statt channel = Abo-Hinweis (Text) in pay[payCountry|DE], ebenfalls ohne Spielgenauigkeit.",
   "rules": [
+    {"pay": "Prime Video (Dienstags-Topspiel, möglich)", "comps": ["ucl"], "weekdays": [2], "germanOnly": true, "note": "Prime zeigt bis 2026/27 dienstags ein Topspiel (Paket A1), welches steht erst kurz vorher fest"},
     {"channel": "fandango", "comps": ["bl1"], "note": "Fast alle BL-Spiele gratis, Topspiele teils nur auf USA Network"},
     {"channel": "bl-youtube", "comps": ["bl1", "bl2"], "countries": ["IE", "MM"]},
     {"channel": "bl-youtube", "comps": ["bl2"], "countries": ["GB"]},

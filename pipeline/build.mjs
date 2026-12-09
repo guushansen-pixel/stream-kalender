@@ -188,6 +188,7 @@ function enrich(m) {
     if (!r.comps.includes(m.comp)) continue;
     if (r.weekdays && !r.weekdays.includes(bd.weekday)) continue;
     if (r.germanOnly && !m.de) continue;
+    if (r.pay) { addList(m.pay, r.payCountry || "DE", r.pay); continue; }   // Abo-Hinweis ohne Spielgenauigkeit (z. B. Prime-Topspiel)
     const c = byId[r.channel];
     if (!c) { errors.push(`Regel verweist auf unbekannten Kanal ${r.channel}`); continue; }
     for (const country of r.countries || regionsOf(c)) addOffer(m, c.id, country, 'möglich', 'regel', r.note);

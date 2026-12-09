@@ -25,7 +25,9 @@ stehen in `registry/blocklist.json` und werden nie angezeigt.
 - `registry/` ist **kuratiert**. Das ist der eigentliche Wert des Projekts:
   - `channels.json`: das einzige, was die App als „frei“ zeigt. `access: partial` und
     `country: "*"` (Plattformen mit Länderliste in `regions`) ergeben immer „möglich“.
-  - `rules.json`: Wettbewerb → Sender ohne Spielgenauigkeit, immer „möglich“.
+  - `rules.json`: Wettbewerb → Sender ohne Spielgenauigkeit, immer „möglich“. Mit `pay`
+    statt `channel` ein Abo-Hinweis in `pay.DE` (seit 2026-12-09: Prime-Dienstags-Topspiel
+    der CL bei Spielen mit deutschem Team; Morgenblatt zeigt es an).
   - `manual-events.json`: Termine ohne API (Handball, Basketball-Quali, Boxen, Darts) und
     `overrides` (spielgenaue Free-TV-Zusagen, z. B. Sat.1-Spiele, Pokal-Spiele bei ARD/ZDF).
   - `pay.json`, `blocklist.json`.
