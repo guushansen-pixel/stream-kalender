@@ -1,16 +1,11 @@
 {
- "generatedAt": "2026-12-09T18:43:57.674Z",
+ "generatedAt": "2026-12-10T20:38:09.043Z",
  "_doc": "Pflege-Queue: Sender, die weder in channels.json noch in pay.json/blocklist.json stehen. ftaUnknown = laut liveonsat unverschluesselt - zuerst pruefen.",
  "ftaUnknown": [
   {
    "name": "CBC Sport HD",
-   "count": 4,
-   "example": "Real Betis – Como 1907 (ucl)"
-  },
-  {
-   "name": "Ictimai TV HD",
-   "count": 1,
-   "example": "FC Arsenal – Real Madrid (ucl)"
+   "count": 2,
+   "example": "RSC Anderlecht – TSG Hoffenheim (uel)"
   }
  ],
  "otherUnknown": [
@@ -20,444 +15,129 @@
    "example": "FC Barcelona – Virtus Bologna (el)"
   },
   {
-   "name": "ART Motion Sport 1 HD",
+   "name": "Blue Sport 1 Live HD",
    "count": 3,
-   "example": "Real Betis – Como 1907 (ucl)"
+   "example": "Real Madrid – Valencia Basket (el)"
   },
   {
-   "name": "ART Motion Sport 2 HD",
-   "count": 3,
-   "example": "Slovan Bratislava – Shakhtar Donetsk (ucl)"
+   "name": "New World Sport 5 Togo",
+   "count": 2,
+   "example": "RSC Anderlecht – TSG Hoffenheim (uel)"
   },
   {
    "name": "5 MAX Israel HD",
-   "count": 3,
-   "example": "Borussia Dortmund – Inter Mailand (ucl)"
+   "count": 2,
+   "example": "Paris Basketball – Real Madrid (el)"
   },
   {
-   "name": "Cytavision Sports 3 HD",
-   "count": 2,
-   "example": "Real Betis – Como 1907 (ucl)"
-  },
-  {
-   "name": "Cytavision Sports 4K 1 UHD",
-   "count": 2,
-   "example": "Real Betis – Como 1907 (ucl)"
-  },
-  {
-   "name": "Cytavision Sports PPV 3 HD",
-   "count": 2,
-   "example": "Real Betis – Como 1907 (ucl)"
-  },
-  {
-   "name": "Digi 4K UHD",
-   "count": 2,
-   "example": "Real Betis – Como 1907 (ucl)"
+   "name": "ART Motion Sport 2 HD",
+   "count": 1,
+   "example": "RSC Anderlecht – TSG Hoffenheim (uel)"
   },
   {
    "name": "Khabar TV HD",
-   "count": 2,
-   "example": "Real Betis – Como 1907 (ucl)"
-  },
-  {
-   "name": "MTV Urheilu 1 Suomi HD",
-   "count": 2,
-   "example": "Real Betis – Como 1907 (ucl)"
-  },
-  {
-   "name": "New World Sport 2 Mauritius",
-   "count": 2,
-   "example": "Real Betis – Como 1907 (ucl)"
-  },
-  {
-   "name": "Pickx+ Sports 2 HD",
-   "count": 2,
-   "example": "Real Betis – Como 1907 (ucl)"
-  },
-  {
-   "name": "Sony Sports TEN 1 India HD",
-   "count": 2,
-   "example": "Real Betis – Como 1907 (ucl)"
-  },
-  {
-   "name": "Sport 1 Hungary HD",
-   "count": 2,
-   "example": "Real Betis – Como 1907 (ucl)"
-  },
-  {
-   "name": "Sport 24 At Sea HD",
-   "count": 2,
-   "example": "Real Betis – Como 1907 (ucl)"
-  },
-  {
-   "name": "Sport 24 In Flight HD",
-   "count": 2,
-   "example": "Real Betis – Como 1907 (ucl)"
-  },
-  {
-   "name": "SuperSport Football Plus HD",
-   "count": 2,
-   "example": "Real Betis – Como 1907 (ucl)"
-  },
-  {
-   "name": "SuperSport MáXimo 1 HD",
-   "count": 2,
-   "example": "Real Betis – Como 1907 (ucl)"
-  },
-  {
-   "name": "We Sport Moldova",
-   "count": 2,
-   "example": "Real Betis – Como 1907 (ucl)"
-  },
-  {
-   "name": "Cytavision Sports 4 HD",
-   "count": 2,
-   "example": "Slovan Bratislava – Shakhtar Donetsk (ucl)"
-  },
-  {
-   "name": "Cytavision Sports 4K 2 UHD",
-   "count": 2,
-   "example": "Slovan Bratislava – Shakhtar Donetsk (ucl)"
-  },
-  {
-   "name": "MTV Urheilu 2 Suomi HD",
-   "count": 2,
-   "example": "Slovan Bratislava – Shakhtar Donetsk (ucl)"
-  },
-  {
-   "name": "New World Sport 3 Togo",
-   "count": 2,
-   "example": "Slovan Bratislava – Shakhtar Donetsk (ucl)"
-  },
-  {
-   "name": "Pickx+ Sports 3 HD",
-   "count": 2,
-   "example": "Slovan Bratislava – Shakhtar Donetsk (ucl)"
-  },
-  {
-   "name": "Q Sport League HD",
-   "count": 2,
-   "example": "Slovan Bratislava – Shakhtar Donetsk (ucl)"
-  },
-  {
-   "name": "Silk Universal HD",
-   "count": 2,
-   "example": "Slovan Bratislava – Shakhtar Donetsk (ucl)"
-  },
-  {
-   "name": "Sony Sports TEN 2 India HD",
-   "count": 2,
-   "example": "Slovan Bratislava – Shakhtar Donetsk (ucl)"
-  },
-  {
-   "name": "Sport 2 Hungary HD",
-   "count": 2,
-   "example": "Slovan Bratislava – Shakhtar Donetsk (ucl)"
-  },
-  {
-   "name": "SuperSport MáXimo 2A HD",
-   "count": 2,
-   "example": "Slovan Bratislava – Shakhtar Donetsk (ucl)"
-  },
-  {
-   "name": "SuperSport Premier League HD",
-   "count": 2,
-   "example": "Slovan Bratislava – Shakhtar Donetsk (ucl)"
-  },
-  {
-   "name": "5 SPORT Israel HD",
-   "count": 2,
-   "example": "FC Arsenal – Real Madrid (ucl)"
-  },
-  {
-   "name": "Sport 24 Extra HD",
-   "count": 2,
-   "example": "Borussia Dortmund – Inter Mailand (ucl)"
-  },
-  {
-   "name": "5 LIVE Israel HD",
    "count": 1,
-   "example": "Real Betis – Como 1907 (ucl)"
+   "example": "RSC Anderlecht – TSG Hoffenheim (uel)"
   },
   {
-   "name": "Blue Sport 8 Live HD",
+   "name": "ART Motion Sport 1 HD",
    "count": 1,
-   "example": "Real Betis – Como 1907 (ucl)"
-  },
-  {
-   "name": "Silk Sport 1 HD",
-   "count": 1,
-   "example": "Real Betis – Como 1907 (ucl)"
-  },
-  {
-   "name": "SuperSport Grandstand HD",
-   "count": 1,
-   "example": "Real Betis – Como 1907 (ucl)"
-  },
-  {
-   "name": "Blue Sport 9 Live HD",
-   "count": 1,
-   "example": "Slovan Bratislava – Shakhtar Donetsk (ucl)"
-  },
-  {
-   "name": "Blue Sport 2 Live HDR",
-   "count": 1,
-   "example": "FC Arsenal – Real Madrid (ucl)"
-  },
-  {
-   "name": "Blue Sport D 1 HD",
-   "count": 1,
-   "example": "FC Arsenal – Real Madrid (ucl)"
-  },
-  {
-   "name": "Kanal A Slovenija HD",
-   "count": 1,
-   "example": "FC Arsenal – Real Madrid (ucl)"
-  },
-  {
-   "name": "LaLiga TV Bar HD",
-   "count": 1,
-   "example": "FC Arsenal – Real Madrid (ucl)"
-  },
-  {
-   "name": "RTL Club Belgique",
-   "count": 1,
-   "example": "FC Arsenal – Real Madrid (ucl)"
-  },
-  {
-   "name": "Sony Sports TEN 3 India HD",
-   "count": 1,
-   "example": "FC Arsenal – Real Madrid (ucl)"
-  },
-  {
-   "name": "Sony Sports TEN 4 India HD",
-   "count": 1,
-   "example": "FC Arsenal – Real Madrid (ucl)"
-  },
-  {
-   "name": "TOP Channel HD",
-   "count": 1,
-   "example": "FC Arsenal – Real Madrid (ucl)"
-  },
-  {
-   "name": "Zor TV Uzbekistan",
-   "count": 1,
-   "example": "FC Arsenal – Real Madrid (ucl)"
-  },
-  {
-   "name": "Blue Sport 1 Live UHD",
-   "count": 1,
-   "example": "Borussia Dortmund – Inter Mailand (ucl)"
-  },
-  {
-   "name": "Blue Sport 3 Live HDR",
-   "count": 1,
-   "example": "Borussia Dortmund – Inter Mailand (ucl)"
-  },
-  {
-   "name": "Blue Sport 6 Live HD",
-   "count": 1,
-   "example": "Borussia Dortmund – Inter Mailand (ucl)"
-  },
-  {
-   "name": "Blue Sport D 2 HD",
-   "count": 1,
-   "example": "Borussia Dortmund – Inter Mailand (ucl)"
-  },
-  {
-   "name": "Cytavision Sports 6 HD",
-   "count": 1,
-   "example": "Borussia Dortmund – Inter Mailand (ucl)"
+   "example": "Bayer 04 Leverkusen – Besiktas Istanbul (uel)"
   },
   {
    "name": "New World Sport 1 Mauritius",
    "count": 1,
-   "example": "Borussia Dortmund – Inter Mailand (ucl)"
+   "example": "Bayer 04 Leverkusen – Besiktas Istanbul (uel)"
   },
   {
-   "name": "Silk Sport 2 HD",
+   "name": "Sony Sports TEN 1 India HD",
    "count": 1,
-   "example": "Borussia Dortmund – Inter Mailand (ucl)"
+   "example": "Bayer 04 Leverkusen – Besiktas Istanbul (uel)"
   },
   {
-   "name": "Sony Sports TEN 5 India HD",
+   "name": "Sport 2 Czechia HD",
    "count": 1,
-   "example": "Borussia Dortmund – Inter Mailand (ucl)"
+   "example": "Bayer 04 Leverkusen – Besiktas Istanbul (uel)"
   },
   {
-   "name": "SuperSport Action HD",
+   "name": "Sport 24 Extra HD",
    "count": 1,
-   "example": "Borussia Dortmund – Inter Mailand (ucl)"
+   "example": "Bayer 04 Leverkusen – Besiktas Istanbul (uel)"
   },
   {
-   "name": "SuperSport MáXimo 3A HD",
+   "name": "SuperSport 3 Albania HD",
    "count": 1,
-   "example": "Borussia Dortmund – Inter Mailand (ucl)"
+   "example": "Bayer 04 Leverkusen – Besiktas Istanbul (uel)"
   },
   {
    "name": "SuperSport PSL HD",
    "count": 1,
-   "example": "Borussia Dortmund – Inter Mailand (ucl)"
-  },
-  {
-   "name": "5 STARS Israel HD",
-   "count": 1,
-   "example": "PSV Eindhoven – Atletico Madrid (ucl)"
-  },
-  {
-   "name": "ART Motion Sport 4 HD",
-   "count": 1,
-   "example": "PSV Eindhoven – Atletico Madrid (ucl)"
-  },
-  {
-   "name": "Blue Sport 2 Live HD",
-   "count": 1,
-   "example": "PSV Eindhoven – Atletico Madrid (ucl)"
+   "example": "Bayer 04 Leverkusen – Besiktas Istanbul (uel)"
   },
   {
    "name": "Cytavision Sports 7 HD",
    "count": 1,
-   "example": "PSV Eindhoven – Atletico Madrid (ucl)"
-  },
-  {
-   "name": "Pickx+ Sports 4 HD",
-   "count": 1,
-   "example": "PSV Eindhoven – Atletico Madrid (ucl)"
+   "example": "AFC Bournemouth – Viktoria Pilsen (uel)"
   },
   {
    "name": "Q Sport Arena HD",
    "count": 1,
-   "example": "PSV Eindhoven – Atletico Madrid (ucl)"
+   "example": "AFC Bournemouth – Viktoria Pilsen (uel)"
   },
   {
-   "name": "SuperSport Kickoff HD",
+   "name": "Sport 1 Czechia HD",
    "count": 1,
-   "example": "PSV Eindhoven – Atletico Madrid (ucl)"
+   "example": "AFC Bournemouth – Viktoria Pilsen (uel)"
   },
   {
-   "name": "SuperSport MáXimo 360",
+   "name": "SuperSport Football Plus HD",
    "count": 1,
-   "example": "PSV Eindhoven – Atletico Madrid (ucl)"
+   "example": "AFC Bournemouth – Viktoria Pilsen (uel)"
   },
   {
-   "name": "5 PLUS Israel HD",
+   "name": "ANT 1 Hellas HD",
    "count": 1,
-   "example": "FC Liverpool – FC Porto (ucl)"
+   "example": "SC Freiburg – Panathinaikos FC (uecl)"
   },
   {
-   "name": "Blue Sport 1 Live HD",
+   "name": "Cytavision Sports 4 HD",
    "count": 1,
-   "example": "FC Liverpool – FC Porto (ucl)"
-  },
-  {
-   "name": "Blue Sport 4 Live HDR",
-   "count": 1,
-   "example": "FC Liverpool – FC Porto (ucl)"
-  },
-  {
-   "name": "MTV Urheilu 3 Suomi HD",
-   "count": 1,
-   "example": "FC Liverpool – FC Porto (ucl)"
-  },
-  {
-   "name": "Pickx+ Sports 5 HD",
-   "count": 1,
-   "example": "FC Liverpool – FC Porto (ucl)"
-  },
-  {
-   "name": "Silk Sport 3 HD",
-   "count": 1,
-   "example": "FC Liverpool – FC Porto (ucl)"
-  },
-  {
-   "name": "TVNet Sport Azerbaijan",
-   "count": 1,
-   "example": "FC Liverpool – FC Porto (ucl)"
-  },
-  {
-   "name": "ART Motion Sport 6 HD",
-   "count": 1,
-   "example": "RC Lens – FK Bodö/Glimt (ucl)"
-  },
-  {
-   "name": "Blue Sport 5 Live HD",
-   "count": 1,
-   "example": "RC Lens – FK Bodö/Glimt (ucl)"
+   "example": "SC Freiburg – Panathinaikos FC (uecl)"
   },
   {
    "name": "New World Sport 6 Togo",
    "count": 1,
-   "example": "RC Lens – FK Bodö/Glimt (ucl)"
-  },
-  {
-   "name": "Pickx+ Sports 8",
-   "count": 1,
-   "example": "RC Lens – FK Bodö/Glimt (ucl)"
-  },
-  {
-   "name": "SuperSport Extra HD",
-   "count": 1,
-   "example": "RC Lens – FK Bodö/Glimt (ucl)"
-  },
-  {
-   "name": "ART Motion Sport 3 HD",
-   "count": 1,
-   "example": "LASK – Fenerbahçe SK (ucl)"
-  },
-  {
-   "name": "Blue Sport 4 Live HD",
-   "count": 1,
-   "example": "LASK – Fenerbahçe SK (ucl)"
-  },
-  {
-   "name": "New World Sport 4 Togo",
-   "count": 1,
-   "example": "LASK – Fenerbahçe SK (ucl)"
-  },
-  {
-   "name": "Pickx+ Sports 7 HD",
-   "count": 1,
-   "example": "LASK – Fenerbahçe SK (ucl)"
-  },
-  {
-   "name": "SuperSport LaLiga HD",
-   "count": 1,
-   "example": "LASK – Fenerbahçe SK (ucl)"
-  },
-  {
-   "name": "ART Motion Sport 5 HD",
-   "count": 1,
-   "example": "VfB Stuttgart – Lille OSC (ucl)"
-  },
-  {
-   "name": "Blue Sport 3 Live HD",
-   "count": 1,
-   "example": "VfB Stuttgart – Lille OSC (ucl)"
-  },
-  {
-   "name": "Cytavision Sports 2 HD",
-   "count": 1,
-   "example": "VfB Stuttgart – Lille OSC (ucl)"
-  },
-  {
-   "name": "New World Sport 5 Togo",
-   "count": 1,
-   "example": "VfB Stuttgart – Lille OSC (ucl)"
-  },
-  {
-   "name": "Pickx+ Sports 6 HD",
-   "count": 1,
-   "example": "VfB Stuttgart – Lille OSC (ucl)"
+   "example": "SC Freiburg – Panathinaikos FC (uecl)"
   },
   {
    "name": "Q Sport Football HD",
    "count": 1,
-   "example": "VfB Stuttgart – Lille OSC (ucl)"
+   "example": "SC Freiburg – Panathinaikos FC (uecl)"
   },
   {
-   "name": "SuperSport Football HD",
+   "name": "Sony Sports TEN 5 India HD",
    "count": 1,
-   "example": "VfB Stuttgart – Lille OSC (ucl)"
+   "example": "SC Freiburg – Panathinaikos FC (uecl)"
+  },
+  {
+   "name": "Blue Sport 5 Live HD",
+   "count": 1,
+   "example": "FC Bayern Munich – Panathinaikos AKTOR Athens (el)"
+  },
+  {
+   "name": "Blue Sport 4 Live HD",
+   "count": 1,
+   "example": "Olympiacos Piraeus – Partizan Mozzart Bet Belgrade (el)"
+  },
+  {
+   "name": "Blue Sport 2 Live HD",
+   "count": 1,
+   "example": "Panathinaikos AKTOR Athens – Olympiacos Piraeus (el)"
+  },
+  {
+   "name": "5 SPORT Israel HD",
+   "count": 1,
+   "example": "Hapoel IBI Tel Aviv – LDLC ASVEL Villeurbanne (el)"
   }
  ],
  "unknownSlugs": [],
