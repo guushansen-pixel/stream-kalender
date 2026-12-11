@@ -1,18 +1,38 @@
 {
- "generatedAt": "2026-12-10T20:38:09.043Z",
+ "generatedAt": "2026-12-11T21:44:45.525Z",
  "_doc": "Pflege-Queue: Sender, die weder in channels.json noch in pay.json/blocklist.json stehen. ftaUnknown = laut liveonsat unverschluesselt - zuerst pruefen.",
  "ftaUnknown": [
   {
-   "name": "CBC Sport HD",
-   "count": 2,
-   "example": "RSC Anderlecht – TSG Hoffenheim (uel)"
+   "name": "Idman TV HD",
+   "count": 1,
+   "example": "Hamburger SV – FC Schalke 04 (bl1)"
   }
  ],
  "otherUnknown": [
   {
    "name": "Veikkaus TV",
-   "count": 30,
+   "count": 24,
    "example": "FC Barcelona – Virtus Bologna (el)"
+  },
+  {
+   "name": "5 SPORT Israel HD",
+   "count": 6,
+   "example": "Fenerbahce Tarfin Istanbul – Maccabi Rapyd Tel Aviv (el)"
+  },
+  {
+   "name": "5 LIVE Israel HD",
+   "count": 4,
+   "example": "Real Madrid – Valencia Basket (el)"
+  },
+  {
+   "name": "5 PLUS Israel HD",
+   "count": 4,
+   "example": "Fenerbahce Tarfin Istanbul – Maccabi Rapyd Tel Aviv (el)"
+  },
+  {
+   "name": "5 STARS Israel HD",
+   "count": 3,
+   "example": "FC Bayern Munich – Panathinaikos AKTOR Athens (el)"
   },
   {
    "name": "Blue Sport 1 Live HD",
@@ -20,104 +40,9 @@
    "example": "Real Madrid – Valencia Basket (el)"
   },
   {
-   "name": "New World Sport 5 Togo",
-   "count": 2,
-   "example": "RSC Anderlecht – TSG Hoffenheim (uel)"
-  },
-  {
    "name": "5 MAX Israel HD",
    "count": 2,
-   "example": "Paris Basketball – Real Madrid (el)"
-  },
-  {
-   "name": "ART Motion Sport 2 HD",
-   "count": 1,
-   "example": "RSC Anderlecht – TSG Hoffenheim (uel)"
-  },
-  {
-   "name": "Khabar TV HD",
-   "count": 1,
-   "example": "RSC Anderlecht – TSG Hoffenheim (uel)"
-  },
-  {
-   "name": "ART Motion Sport 1 HD",
-   "count": 1,
-   "example": "Bayer 04 Leverkusen – Besiktas Istanbul (uel)"
-  },
-  {
-   "name": "New World Sport 1 Mauritius",
-   "count": 1,
-   "example": "Bayer 04 Leverkusen – Besiktas Istanbul (uel)"
-  },
-  {
-   "name": "Sony Sports TEN 1 India HD",
-   "count": 1,
-   "example": "Bayer 04 Leverkusen – Besiktas Istanbul (uel)"
-  },
-  {
-   "name": "Sport 2 Czechia HD",
-   "count": 1,
-   "example": "Bayer 04 Leverkusen – Besiktas Istanbul (uel)"
-  },
-  {
-   "name": "Sport 24 Extra HD",
-   "count": 1,
-   "example": "Bayer 04 Leverkusen – Besiktas Istanbul (uel)"
-  },
-  {
-   "name": "SuperSport 3 Albania HD",
-   "count": 1,
-   "example": "Bayer 04 Leverkusen – Besiktas Istanbul (uel)"
-  },
-  {
-   "name": "SuperSport PSL HD",
-   "count": 1,
-   "example": "Bayer 04 Leverkusen – Besiktas Istanbul (uel)"
-  },
-  {
-   "name": "Cytavision Sports 7 HD",
-   "count": 1,
-   "example": "AFC Bournemouth – Viktoria Pilsen (uel)"
-  },
-  {
-   "name": "Q Sport Arena HD",
-   "count": 1,
-   "example": "AFC Bournemouth – Viktoria Pilsen (uel)"
-  },
-  {
-   "name": "Sport 1 Czechia HD",
-   "count": 1,
-   "example": "AFC Bournemouth – Viktoria Pilsen (uel)"
-  },
-  {
-   "name": "SuperSport Football Plus HD",
-   "count": 1,
-   "example": "AFC Bournemouth – Viktoria Pilsen (uel)"
-  },
-  {
-   "name": "ANT 1 Hellas HD",
-   "count": 1,
-   "example": "SC Freiburg – Panathinaikos FC (uecl)"
-  },
-  {
-   "name": "Cytavision Sports 4 HD",
-   "count": 1,
-   "example": "SC Freiburg – Panathinaikos FC (uecl)"
-  },
-  {
-   "name": "New World Sport 6 Togo",
-   "count": 1,
-   "example": "SC Freiburg – Panathinaikos FC (uecl)"
-  },
-  {
-   "name": "Q Sport Football HD",
-   "count": 1,
-   "example": "SC Freiburg – Panathinaikos FC (uecl)"
-  },
-  {
-   "name": "Sony Sports TEN 5 India HD",
-   "count": 1,
-   "example": "SC Freiburg – Panathinaikos FC (uecl)"
+   "example": "Panathinaikos AKTOR Athens – Crvena Zvezda Meridianbet Belgrade (el)"
   },
   {
    "name": "Blue Sport 5 Live HD",
@@ -135,9 +60,14 @@
    "example": "Panathinaikos AKTOR Athens – Olympiacos Piraeus (el)"
   },
   {
-   "name": "5 SPORT Israel HD",
+   "name": "Channel 1 Russia HD",
    "count": 1,
-   "example": "Hapoel IBI Tel Aviv – LDLC ASVEL Villeurbanne (el)"
+   "example": "Dmitry Bivol – Callum Smith (box)"
+  },
+  {
+   "name": "Sport+ Qazaqstan",
+   "count": 1,
+   "example": "Dmitry Bivol – Callum Smith (box)"
   }
  ],
  "unknownSlugs": [],
