@@ -2,7 +2,7 @@
 
 > **Stillgelegt (2026-12-13), „erstmal“.** Auf Daniels Wunsch ruhend; nichts
 > weiterentwickeln, bis er es ausdrücklich wieder aufnimmt. Die GitHub Action
-> `update.yml` läuft weiter, solange sie nicht abgeschaltet wird.
+> `update.yml` ist seit 2026-12-13 abgeschaltet (GitHub → Actions → Enable workflow).
 
 Android-App (WebView via [apk-builder](../apk-builder)): Kalender für Top-Sportevents
 (Fußball-Bundesliga 1–3, DFB-Pokal, CL/EL/ECL, Länderspiele, EuroLeague/EuroCup,
